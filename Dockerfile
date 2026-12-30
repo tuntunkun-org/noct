@@ -1,18 +1,12 @@
-FROM ubuntu:20.04
+FROM python:3.13-slim
 
-RUN apt-get update
-RUN apt-get -y install apt-utils python3.7 python3-pip python3-venv locales
-
-RUN pip3 install poetry
-
+RUN pip install --no-cache-dir poetry
 RUN poetry config virtualenvs.create false
-COPY pyproject.toml pyproject.toml
 
-COPY Pipfile.lock Pipfile.lock
-RUN poetry install --no-root
+COPY pyproject.toml poetry.lock ./
+RUN poetry install --only main --no-root
 
 ADD . .
-RUN poetry install
+RUN poetry install --only main
 
 CMD ["bash"]
-
