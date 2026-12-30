@@ -28,14 +28,18 @@
 ## SLACKにメッセージを送信する
   SLACKにメッセージを送信する際には、環境変数として渡す方法、オプションとして渡す方法があります。
 
-```bash tab="環境変数からURLを設定する"
-export SLACK_WEBHOOK_URL=[SLACK 通知用URL]
-noct slack [CHANNEL] [TITLE] [USERNAME] [ICON_EMOJI]
-```
+=== "環境変数からURLを設定する"
 
-```bash tab="コマンド引数からURLを設定する"
-noct slack [CHANNEL] [TITLE] [USERNAME] [ICON_EMOJI] --url [SLACK 通知用URL]
-```
+    ```bash
+    export SLACK_WEBHOOK_URL=[SLACK 通知用URL]
+    noct slack [CHANNEL] [TITLE] [USERNAME] [ICON_EMOJI]
+    ```
+
+=== "コマンド引数からURLを設定する"
+
+    ```bash
+    noct slack [CHANNEL] [TITLE] [USERNAME] [ICON_EMOJI] --url [SLACK 通知用URL]
+    ```
 
 ### コマンド引数
   SLACKにメッセージを送信した際には以下のようにSLACK側に通知メッセージが送信されます。
@@ -63,13 +67,17 @@ noct slack [CHANNEL] [TITLE] [USERNAME] [ICON_EMOJI] --url [SLACK 通知用URL]
 
 ### オプション
 #### URL付きボタンを送信する
-```bash tab="引数"
-noct slack [チャネル名] --buttons "メッセージ:ボタンを入力した際に遷移するURL" --url [SLACK 通知用URL]
-```
+=== "引数"
 
-```bash tab="実行コマンドサンプル"
-noct slack [チャネル名] --buttons "メッセージ:https://example.com/" --url [SLACK 通知用URL]
-```
+    ```bash
+    noct slack [チャネル名] --buttons "メッセージ:ボタンを入力した際に遷移するURL" --url [SLACK 通知用URL]
+    ```
+
+=== "実行コマンドサンプル"
+
+    ```bash
+    noct slack [チャネル名] --buttons "メッセージ:https://example.com/" --url [SLACK 通知用URL]
+    ```
 
 > **URL付きのボタンを送信**  
 > ![URL付きのボタンを送信](./images/slack_single_button.png)

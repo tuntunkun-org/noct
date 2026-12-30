@@ -5,7 +5,7 @@
 ## インストール
   NOCTをインストールするためには、pipコマンドを使用します。
 
-```bash tab='bash'
+```bash
 pip install noct
 ```
 
