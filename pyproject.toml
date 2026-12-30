@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "noct"
-version = "0.1.5"
+version = "0.1.6"
 description = "Command Line Notification Tool"
 readme = "README.md"
 authors = ["Naoya Sawada <naoya@tuntunkun.com>"]
